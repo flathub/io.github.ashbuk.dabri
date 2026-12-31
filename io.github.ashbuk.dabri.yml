@@ -140,6 +140,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/AshBuk/dabri.git
-        tag: v2.7.0
-        commit: 054f0c2e95286119c69f64e4e724a8cb10fc4910
+        tag: v2.7.1
+        commit: 6f2f072d01281c4c98e8896e8bda08e4109b3f8a
       - packaging/flatpak/go.mod.yml
